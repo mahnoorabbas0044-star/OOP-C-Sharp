@@ -24,6 +24,20 @@ namespace OOP_Project_1.Product
             repo.SaveInFile(product);
         }
 
+        // For Category
+        public List<ProductModel> GetFilteredData()
+        {
+            repo.SaveAllFilteredData(product);
+            return repo.GetAllFilteredData(category);
+            
+        }
+        //For Numeric Value
+        public List<ProductModel> GetFilterNumeric()
+        {
+            return repo.GetFilterNumericData();
+        }
+
+        public bool matchingRecord()
         public ProductModel SearchByName(string name)
         {
             foreach (ProductModel product in repo.GetProductsFromFile())

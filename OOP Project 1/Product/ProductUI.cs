@@ -66,6 +66,10 @@ namespace OOP_Project_1.Product
                 }
                 else if (option == "13")
                 {
+                    GetFilteredData();
+                }
+                else if (option == "14")
+                {
                     break;
                 }
                 else { Console.WriteLine("Wrong option selected"); }
@@ -98,6 +102,14 @@ namespace OOP_Project_1.Product
                 Console.WriteLine(p.ToString());
             }
             Console.ReadKey();
+        }
+        public void GetFilteredData()
+        {
+            List<ProductModel> products = service.GetFilteredData();
+            foreach (ProductModel product in products)
+            {
+                Console.WriteLine(product.ToString());
+            }
         }
         public void SearchProduct()
         {
@@ -204,9 +216,20 @@ namespace OOP_Project_1.Product
             float discount = float.Parse(Console.ReadLine());
             Console.WriteLine("Enter stock");
             int stock = int.Parse(Console.ReadLine());
+            Console.WriteLine("Enter product category");
+            string category = Console.ReadLine();
 
-            ProductModel product = new ProductModel(name, description, pprice, sprice, discount,stock);
+            ProductModel product = new ProductModel(name, description, pprice, sprice, discount,stock,category);
             return product;
+        }
+        public void DisplayTable()
+        {
+            Console.WriteLine("-----------------------------------------------------------");
+            Console.WriteLine("No. of matching records" + matchingRecord);
+            Console.WriteLine("total numeric field" + total);
+            Console.WriteLine("Lowest value" + LowestMatched);
+            Console.WriteLine("Highest value" + HighestMatched);
+
         }
         public string ProductMenu()
         {
@@ -225,8 +248,9 @@ namespace OOP_Project_1.Product
             Console.WriteLine("10 Sort Products by Price");
             Console.WriteLine("11 Sort Products by Name");
             Console.WriteLine("12 Restock Products");
+            Console.WriteLine("13 View Filtered Data");
             Console.ForegroundColor = ConsoleColor.Red;
-            Console.WriteLine("13 Back");
+            Console.WriteLine("14 Back");
             Console.ForegroundColor = ConsoleColor.White;
             string option = Console.ReadLine();
             return option;

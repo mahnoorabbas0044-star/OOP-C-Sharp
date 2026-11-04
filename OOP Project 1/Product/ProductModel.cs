@@ -14,8 +14,9 @@ namespace OOP_Project_1.Product
         private float salePrice;
         private float discount;
         private int stock;
+        private string category;
 
-        public ProductModel(string name, string desc, float pprice,float salePrice,float discount,int stock)
+        public ProductModel(string name, string desc, float pprice,float salePrice,float discount,int stock,string category)
         {
             this.name = name;
             this.description = desc;
@@ -23,6 +24,7 @@ namespace OOP_Project_1.Product
             this.salePrice = salePrice;
             this.discount = discount;
             this.stock = stock;
+            this.category = category;
         }
         public void SetName(string name)
         {
@@ -39,10 +41,12 @@ namespace OOP_Project_1.Product
         public void SetStock(int stock) { this.stock = stock; }
         public int GetStock() { return stock; }
         public void AddStock(int quantity) { this.stock = this.stock + quantity; }
+        public string GetCategory() { return this.category; }
+        public void SetCategory(string category) { this.category = category; }
 
         public override string ToString()
         {
-            return $"{name},{description},{purchasePrice},{salePrice},{discount},{stock}";
+            return $"{name},{description},{purchasePrice},{salePrice},{discount},{stock},{category}";
         }
 
     }
