@@ -1,0 +1,32 @@
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\bg.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\Bullet.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\end.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\enemy1.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\enemy2.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\enemy3.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\explosion.wav
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\gameover.wav
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\player.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\shoot.wav
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\start.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\Assets\win.png
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\SpaceCraft Game.exe
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\SpaceCraft Game.deps.json
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\SpaceCraft Game.runtimeconfig.json
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\SpaceCraft Game.dll
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\bin\Debug\net10.0-windows\SpaceCraft Game.pdb
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft_Game.frmEnd.resources
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft_Game.frmStart.resources
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft_Game.Properties.Resources.resources
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.csproj.GenerateResource.cache
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.AssemblyInfoInputs.cache
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.AssemblyInfo.cs
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.csproj.CoreCompileInputs.cache
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.dll
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\refint\SpaceCraft Game.dll
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.pdb
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft Game.genruntimeconfig.cache
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\ref\SpaceCraft Game.dll
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCra.ABEE12DA.Up2Date
+C:\Users\FIREFLY LAPTOP'S\source\repos\DATABASE_PROJECT_SHOPDB\DATABASE_PROJECT_SHOPDB\SpaceCraft Game\SpaceCraft Game\obj\Debug\net10.0-windows\SpaceCraft_Game.frmGame.resources
